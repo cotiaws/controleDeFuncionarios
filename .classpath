@@ -6,5 +6,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/Samsung/Desktop/COTI - Aulas/Java WebDeveloper - Formação Fullstack SQS 09h as 13h - Início em 28.07/workspace/projetoAula03/controleDeFuncionarios/mysql-connector-j-8.4.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
